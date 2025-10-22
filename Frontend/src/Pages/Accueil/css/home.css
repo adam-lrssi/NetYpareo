@@ -1,0 +1,73 @@
+.container-home {
+    width: 100vw;
+    height: 100vh;
+    background-image: url('../../../assets/background-home.png');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+/* Header - Logo  */
+.container-home .header-home .logo {
+    margin-left: 40px;
+    padding-top: 20px;
+}
+
+.container-home .header-home .logo img {
+    height: 150px;
+}
+
+/* Content home - choix du role */
+.container-home .content-home {
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.container-home .content-home .rect {
+    background-color: rgba(255, 255, 255, 0.45);
+    width: 350px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px;
+}
+
+.container-home .content-home .rect .row {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+}
+
+.container-home .content-home .rect .row a {
+    width: 100%;
+}
+
+
+.container-home .content-home .rect .row .card {
+    width: 100%;
+    height: 60px;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    justify-content: start;
+    padding-left: 10px;
+    background-color: rgba(255, 255, 255, 0.7);
+}
+
+.container-home .content-home .rect .row .card i {
+    color: rgba(0, 0, 0, 0.3);
+    font-size: 2rem;
+}
+
+.container-home .content-home .rect .row .card p {
+    color: #000;
+}

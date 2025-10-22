@@ -1,0 +1,80 @@
+.container-login {
+    width: 100vw;
+    height: 100vh;
+    background-image: url(../../../assets/background-home.png);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header - Logo */ 
+
+.container-login .header-login .logo {
+    margin-left: 40px;
+    padding-top: 20px;
+}
+
+.container-login .header-login .logo img{
+    height: 150px;
+}
+
+/* Content Login - Formulaire */ 
+.container-login .content-login {
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.container-login .content-login .rect {
+    background-color: rgba(255, 255, 255, 0.45);
+    width: 350px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px;
+}
+.container-login .content-login .rect .form {
+    width: 350px;
+}
+.container-login .content-login .rect .form h1 {
+    font-size: 2rem;
+    font-weight: 600;
+    text-align: center;
+    color: #fff;
+}
+
+.container-login .content-login .rect .form p {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 1.2rem;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.container-login .content-login .rect .form form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.container-login .content-login .rect .form form input {
+    width: 70%;
+}
+
+.container-login .content-login .rect .form form input::placeholder {
+    color: #fff;
+}
+
+.container-login .content-login .rect .form form button {
+    background: #2A3B7E;
+}
+
+.container-login .content-login .rect .form form input:focus {
+    border: 3px solid #2A3B7E;
+}
